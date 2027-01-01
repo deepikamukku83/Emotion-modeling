@@ -64,7 +64,7 @@ To launch the app interface:
 ```bash
 python app.py
 ```
-*(If `app.py` is built with Streamlit, run `streamlit run app.py` instead.)*
+
 
 To run the pipeline directly:
 ```bash
@@ -83,6 +83,3 @@ python main.py
 ## 👤 Author
 **Deepika Mukku**  
 [GitHub](https://github.com/deepikamukku83)
-```
-
-*(Just double-check that the repository name in the `git clone` URL matches the exact name on your GitHub account.)*
